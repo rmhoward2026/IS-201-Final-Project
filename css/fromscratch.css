@@ -1,0 +1,38 @@
+@charset "utf-8";
+
+h1{
+        text-align: center;
+        font-family: "Segoe Script";
+        font-size: 30pt;
+        color:darkred
+}
+h2{
+        text-align: center;
+        font-family:"Segoe Script";
+        font-size: 16pt;
+        color:darkred
+}
+body{
+        text-align: center;
+        font-family:Georgia, 'Times New Roman', Times, serif;
+        font-size:medium;
+        background-color: mistyrose;
+        color:darkslategray;
+}
+ol{
+        display: inline-block;
+        text-align:left;
+}
+.tableu-sizing{
+        display:inline-block;
+        zoom:0.5;
+}
+.ending{
+        font-size:10px;
+        text-align: right;
+}
+.section {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 15px;
+}
